@@ -1,0 +1,16 @@
+{
+  "name": "Anita Kumari",
+  "short_name": "Anita",
+  "description": "Head Teacher of a government primary school in Muzaffarpur, Bihar.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    }
+  ]
+}
